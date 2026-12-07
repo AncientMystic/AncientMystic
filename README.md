@@ -39,4 +39,12 @@ It is built around a simple principle: **knowledge should be earned, not generat
 
 **Early development · Preview.** The project is actively being developed. Its source is not currently published in the repository, so there are no public installation steps or downloads yet.
 
+## 💛 Support development
+
+- **Cash App:** `$AncientMystic144`
+- **Monero (XMR):** `44FeV38E1xVV87EaynuNkxcBpmi2G5kSE5n1wPSYjezD87MwsPckBs7SvwJmTRJ15rA3TDYSLPTpY7jyzdVTu9Sv9mtoHpi`
+
+---
+
+
 [**Read the project overview →**](https://github.com/AncientMystic/TheHive)
