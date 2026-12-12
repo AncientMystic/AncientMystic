@@ -25,6 +25,7 @@ It is built around a simple principle: **knowledge should be earned, not generat
 - **Local by design** — runs on local hardware, with knowledge kept in a readable local store.
 - **Verification before memory** — claims must pass the system's gates before they are promoted to durable knowledge; uncertainty stays visible.
 - **Auditable by construction** — decisions carry provenance in an append-only, hash-chained ledger, with recorded rollback rather than silent edits.
+- **Evidence-gated retrieval** — replaces fixed top-k with a precision-weighted stopping law to dynamically compute exactly when sufficient evidence has been gathered.
 - **Beyond a chatbot wrapper** — conversation is an interface; the core reasoning loop is designed to operate independently of an LLM. An external model can act as an optional reviewer, but its output must pass the same checks.
 
 ## Architecture at a glance
