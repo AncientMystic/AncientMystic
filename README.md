@@ -39,6 +39,11 @@ It is built around a simple principle: **knowledge should be earned, not generat
 
 **Early development · Preview.** The project is actively being developed. Its source is not currently published in the repository, so there are no public installation steps or downloads yet.
 
+---
+
+<h1 align="center"><img width="1200" src="https://github.com/AncientMystic/AncientMystic/blob/main/assets/Queen%20Beneath%20the%20Star%20Map.png"></h1>
+
+
 ## 💛 Support development
 
 - **Cash App:** `$AncientMystic144`
